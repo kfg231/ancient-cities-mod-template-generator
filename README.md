@@ -81,3 +81,7 @@ Your translation
 
 - Generated translation mods contain the game's original English text and artwork, which belong to Uncasual Games. This repository contains no game files.
 - This is an unofficial project, not affiliated with or endorsed by Uncasual Games.
+
+## License
+
+[MIT](LICENSE). This covers the scripts in this repository, not the game content in generated mods.
