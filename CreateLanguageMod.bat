@@ -97,10 +97,11 @@ function Write-Game($path, $text) {
   [IO.File]::WriteAllText($path, $text, [Text.Encoding]::Unicode)
 }
 
+# SteamModId は書かない。0,0 があるとゲームのmodリストに表示されない (公開時にゲームが追加する)
 function New-IndexText($title, $desc, $change, $type, $content, $version) {
   $rows = @(@('String','Changelog',$change), @('String','Content',$content),
             @('String','Description',$desc), @('String','GameVersion',$version),
-            @('U32x2','SteamModId','0,0'), @('String','Title',$title), @('String','Type',$type))
+            @('String','Title',$title), @('String','Type',$type))
   $out = "`r`n"
   foreach ($r in $rows) {
     $out += "$($r[0]):`r`n{`r`n`tName:`"$($r[1])`"`r`n"
